@@ -4,7 +4,7 @@
 - Analysed customer behaviour, churn, and satisfaction using Excel and DAX to uncover insights that inform retention strategies and improve long-term engagement.
 
 ## Grocery Sales Analysis
--Analysed sales trends, product performance, and outlet efficiency using Excel and Power BI to provide actionable insights for inventory optimisation, product focus, and customer satisfaction improvements.
+- Analysed sales trends, product performance, and outlet efficiency using Excel and Power BI to provide actionable insights for inventory optimisation, product focus, and customer satisfaction improvements.
 
 ## Consumer Behaviour Analysis
 - Analysed customer purchasing patterns, product performance, and seasonal trends using SQL and Power BI to uncover insights that guide marketing strategies, inventory decisions, and customer retention efforts.
